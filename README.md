@@ -8,11 +8,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-## Structure
-```
-ui/ (Claude B)  ->  services/  ->  repositories/  ->  database/ (db.py, schema.sql)
-config/ utils/ tests/ main.py dump.py
-```
+
 
 ## Données
 `%APPDATA%/GestionCommerciale/` : `gestion.db`, `logs/app.log`, `backups/`.
@@ -32,7 +28,4 @@ pip install pyinstaller
 pyinstaller --noconsole --name GestionCommerciale --icon assets/icon.ico --add-data "database/schema.sql;database" --hidden-import keyring.backends.Windows main.py
 ```
 
-## Passer le code à Claude
-```bash
-python dump.py    # génère ALL_CODE.txt
-```
+
